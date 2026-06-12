@@ -1,0 +1,2 @@
+add_executable(green_load_example basic_usage.cpp)
+target_link_libraries(green_load_example PRIVATE green_load::green_load)
